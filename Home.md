@@ -1,1 +1,3 @@
-Welcome to the PEPS wiki!
+[[User Manual]]
+
+[[Admin Manual]]
