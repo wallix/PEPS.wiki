@@ -1,0 +1,14 @@
+- Q: What's the pricing?
+- A: PEPS is **free** for up to 30 user accounts. We will introduce paid additional accounts later.
+- Q: Does PEPS provide its own file sharing service?
+- A: Yes.
+- Q: What's the runtime stack?
+- A: Mainly Node.js and MongoDB. Plus solr and exim.
+- Q: Where is my data stored?
+- A: Your data is stored on your server instance, under your control. We will never have any access to your email content, files, etc.
+- Q: Does PEPS display ads?
+- A: No, we won't run any ad program, promo signature, etc. We think we spend our coding time better by implementing product features and our business model relies solely on paid accounts for over 30 users as well as extra features.
+- Q: What data do you collect?
+- A: For our usage metrics, we collect a few statistics like the number of users, number of messages, number of files. Your data **NOT** be sent: any message or file content, any address, header. 
+- Q: Can I check the source code does not do evil?
+- A: Sure, you can. The PEPS server runtime is using Node.js and you can analyze the JavaScript source if you really want to.
