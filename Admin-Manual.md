@@ -2,7 +2,14 @@
 
 ## Backup
 
-There are several ways to backup your PEPS data, including using rsync.
+There are several ways to backup your PEPS data, including using rsync directly at the host running the containers. However, to ensure data integrity, we can use first `mongodump` to generate a fixed backup:
+
+```sh
+# Backup of raw data (content, files)
+docker exec -it peps_mongod mongodump -h HOST -d rawdata --out /data/backup/BACKUPNAME
+# Backup of metadata
+docker exec -it peps_mongod mongodump -h HOST -d webmail --out /data/backup/BACKUPNAME
+```
 
 ## PEPS Update
 
