@@ -1,3 +1,15 @@
+# Admin Manual
+
+In this section, we cover all aspects of administration within a running PEPS server. All details about how to operate the server itself are detailed in the next section.
+
+## Create users and teams
+
+## Classification
+
+## Change user properties
+
+## Advanced features
+
 # Operation Manual
 
 This manual details how to operate the PEPS server which is conveniently packages using 5 Docker containers that are meant to be run on a single host or virtual machine:
