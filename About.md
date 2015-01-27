@@ -4,7 +4,9 @@ We all know that email still matters, but must evolve, be more secure, etc., etc
 
 For the last few years, we pivoted at MLstate from developing a core technology, [Opa](http://opalang.org), to an "email" product for our customers developed with Opa.
 
-Today, we are glad to introduce [PEPS](http://github.com/MLstate/PEPS), a modern messaging solution, to everyone. PEPS is a full-stack solution comprising both the server software, and a client interface.
+Today, we are glad to introduce [PEPS](http://github.com/MLstate/PEPS), a modern messaging solution that does not use email protocols for internal communication, but falls back gracefully to email protocols for sending and receiving emails. 
+
+PEPS is a full-stack solution comprising both the server software, and a client interface. We will also release native mobile apps for iOS and Android.
 
 # Why PEPS?
 
@@ -23,4 +25,4 @@ A shiny video will be here :)
 
 PEPS is a project launched by [MLstate](http://mlstate.com), a startup based in Paris, France.
 
-Feel free to reach out directly to [me](henri at opalang org) for any question or on Twitter @henri_opa
+Feel free to reach out to @henri_opa on Twitter for any question.
