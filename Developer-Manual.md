@@ -1,6 +1,6 @@
 **WIP, this section will be improved soon**
 
-The sample python script demonstrates the use of the PEPS API.
+A [sample python script](https://github.com/MLstate/PEPS/blob/master/scripts/python/webmail.py) demonstrates the use of the PEPS API which will be fully documented here.
 
 # Login
 
