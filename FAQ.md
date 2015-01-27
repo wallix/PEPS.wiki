@@ -9,7 +9,7 @@
 - Q: Where is my data stored?
 - A: Your data is stored on your server instance, under your control. We will never have any access to your email content, files, etc.
 - Q: Does PEPS display ads?
-- A: No, we won't run any ad program, promo signature, etc. We think we spend our coding time better by implementing product features and our business model relies solely on paid accounts for over 30 users as well as extra features.
+- A: No, we won't run any ad program, promo signature, etc. We think we spend our coding time better by implementing product features and focusing on selling support, maintenance and expertise.
 - Q: What data do you collect?
 - A: For our usage metrics, we collect a few statistics like the number of users, number of messages, number of files. Your data **NOT** be sent: any message or file content, any address, header. 
 - Q: Can I check the source code does not do evil?
