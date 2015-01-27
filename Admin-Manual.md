@@ -1,5 +1,11 @@
 # Admin Manual
 
+## Setup
+
+### SMTP
+
+Test that your SMTP service is properly configured with tools such as [MXToolBox](http://mxtoolbox.com/diagnostic.aspx).
+
 ## Backup
 
 There are several ways to backup your PEPS data, including using rsync directly at the host running the containers. However, to ensure data integrity, we can use first `mongodump` to generate a fixed backup:
