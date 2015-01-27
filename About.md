@@ -25,4 +25,4 @@ A shiny video will be here :)
 
 PEPS is a project launched by [MLstate](http://mlstate.com), a startup based in Paris, France.
 
-Feel free to reach out to @henri_opa on Twitter for any question.
+Feel free to reach out to [@henri_opa](https://twitter.com/henri_opa) for anything.
