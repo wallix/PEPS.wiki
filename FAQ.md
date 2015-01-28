@@ -5,7 +5,7 @@
 - Q: Does PEPS provide its own file sharing service?
 - A: Yes.
 - Q: Are messages and files encrypted?
-- A: Currently, we support client side encryption in a very transparent manner. We are still improving how we handle encrypted data and will communicate about this specifically.
+- A: Currently, we support client side encryption for messages in a very transparent manner. We are still improving how we handle encrypted data and will communicate about this specifically.
 - Q: What's the runtime stack?
 - A: Mainly Node.js and MongoDB. Plus solr and Haraka.
 - Q: Where is my data stored?
