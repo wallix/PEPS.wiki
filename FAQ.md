@@ -13,6 +13,6 @@
 - Q: Does PEPS display ads?
 - A: No, we won't run any ad program, promo signature, etc. We think we spend our coding time better by implementing product features and focusing on selling support, maintenance and expertise.
 - Q: What data do you collect?
-- A: For our usage metrics, we collect a few statistics like the number of users, number of messages, number of files. Your data **NOT** be sent: any message or file content, any address, header. 
+- A: For our usage metrics, we collect a few statistics like the number of users, number of messages, number of files. Your data will **NOT** be sent at all. 
 - Q: Can I check the source code does not do evil?
-- A: Sure, you can. The PEPS server runtime is using Node.js and you can analyze the JavaScript source if you really want to.
+- A: Sure, you can. The PEPS server runtime is using Node.js and you can analyze the JavaScript source if you want to.
