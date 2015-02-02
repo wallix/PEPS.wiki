@@ -1,13 +1,13 @@
 - Q: Is PEPS free?
 - A: Currently, PEPS is free for up to 30 user accounts. 
 - Q: Is PEPS open source?
-- We are considering open sourcing the technology, and if you support this option, you should tell us!
+- Yes, PEPS source will be available soon under the Affero GPL license.
 - Q: Does PEPS provide its own file sharing service?
 - A: Yes.
 - Q: Are messages and files encrypted?
 - A: Currently, we support client side encryption for messages in a very transparent manner. We are still improving how we handle encrypted data and will communicate about this specifically.
 - Q: What's the runtime stack?
-- A: Mainly Node.js and MongoDB. Plus solr and Haraka.
+- A: Only standard technologies: Mainly Node.js and MongoDB. Plus solr and Haraka.
 - Q: Where is my data stored?
 - A: Your data is stored on your server instance, under your control. We will never have any access to your email content, files, etc.
 - Q: Does PEPS display ads?
