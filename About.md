@@ -23,6 +23,6 @@ A shiny video will be here :)
 
 # Contact
 
-PEPS is a project launched by [MLstate](http://mlstate.com), a startup based in Paris, France.
+PEPS is a project launched by [MLstate](http://mlstate.com), a startup based in Paris, France and released under the free software AGPL license.
 
 Feel free to reach out to [@henri_opa](https://twitter.com/henri_opa) for anything.
