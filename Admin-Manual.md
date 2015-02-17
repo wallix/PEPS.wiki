@@ -4,10 +4,20 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Create users and teams
 
+### Create users
+
 To create users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload in the sidebar menu.
 you can quickly add users using the field.
 
 ![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6227219/16b3e62e-b69d-11e4-875c-3ec07ba9094d.png)
+
+### Create teams
+
+To create teams hit the People icon in the Topbar menu, then hit Teams in the Sidebar menu.
+Teams are automatically created if you create users with teams options via Bulk upload.
+To create a new team hit "New team" button in the Sidebar.
+
+![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 
 ## Classification
 
@@ -19,11 +29,6 @@ You can also block this user, change his/her password or delete user using top r
 
 ![peps-users-view-001](https://cloud.githubusercontent.com/assets/817369/6227038/2e865c98-b69b-11e4-9d2a-5dc33df4b53d.png)
 
-To create teams hit the People icon in the Topbar menu, then hit Teams in the Sidebar menu.
-Teams are automatically created if you create users with teams options via Bulk upload.
-To create a new team hit "New team" button in the Sidebar.
-
-![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 ## Advanced features
 
 # Operation Manual
