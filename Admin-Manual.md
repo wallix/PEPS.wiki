@@ -35,13 +35,17 @@ By default, five classes are automatically created:
 - *attached*
 
 Note that team classes are automatically created if you create users with teams options via Bulk upload.
-To create a new class, hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu and hit "New class" button. Fill in the form fileds to create a new class.
+To create a new class, hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu and hit "New class" button. 
+
+Fill in the name field. Description is optional. 
+Choose "Not protected" if the class will be used for external communication and choose if you allow or disallow internet diffusion. 
+Choose "Restricted diffusion" if you tend to use this class for internal communication. You can associate this class to a particular team and choose to use encryption.
 
 ![peps-class-create-view-001](https://cloud.githubusercontent.com/assets/817369/6231758/ef504fde-b6c7-11e4-8dc9-7187d8755a17.png)
 
-Once created, you can change class propeties by clicking on the class in the classes list to view. In the edit form you can change class name, description, category and allow or disallow internet diffusion.
+Once created, you can change class propeties by clicking on the class in the classes list to view.
 
-![peps-class-view-001](https://cloud.githubusercontent.com/assets/817369/6232501/af223706-b6cc-11e4-9ece-6d6516e14673.png)
+![peps-class-edit-view](https://cloud.githubusercontent.com/assets/817369/6233096/f2b866d0-b6d0-11e4-8d1c-8532116796d6.png)
 
 You can also create Filters and view users who are using this class in the messages.
 
