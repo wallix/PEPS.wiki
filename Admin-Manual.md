@@ -26,7 +26,7 @@ To create a new team, hit the People icon in the Topbar menu, click on the Teams
 
 Once a team is created, you can edit it or create a child team which will be displayed in the treeview.
 
-You can view a list of team users by hitting a Users button in the topbar menu of the right pane. Even more, you can view and edit user profiles. 
+To view a list of team members, hit a Users submenu button situated right under Topbar. Then you can view and edit teams members profiles.
 
 ![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 
