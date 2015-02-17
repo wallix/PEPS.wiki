@@ -13,7 +13,7 @@ you can quickly add users using the field.
 
 ### Add a single user
 
-To create a single user, hit on the People icon in the Topbar menu, then hit on the New user button in the sidebar menu. Enter user name, email and password to create a new user account.
+To create a single user, hit on the People icon in the Topbar menu, then hit on the Users in the sidebar menu. Click the New user button to view the form. Enter user name, email and password to create a new user account.
 
 ![peps-user-create-view-001](https://cloud.githubusercontent.com/assets/817369/6230463/4b3a3344-b6c0-11e4-965c-650441a13e0a.png)
 
