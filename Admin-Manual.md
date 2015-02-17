@@ -4,7 +4,7 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Create users and teams
 
-### Create users using bulk upload
+### Create users via bulk upload
 
 To create users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload in the sidebar menu.
 you can quickly add users using the field.
@@ -26,6 +26,15 @@ To create a new team hit "New team" button in the Sidebar.
 ![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 
 ## Classification
+
+Classes are used to protect communications. 
+By default open, internal, encrypted classes are created.
+
+To create teams hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu.
+Team classes are automatically created if you create users with teams options via Bulk upload.
+To create a new class hit "New class" button in the Sidebar.
+
+![peps-class-create-view-001](https://cloud.githubusercontent.com/assets/817369/6231758/ef504fde-b6c7-11e4-8dc9-7187d8755a17.png)
 
 ## Change user properties
 
