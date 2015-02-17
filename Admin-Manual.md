@@ -8,7 +8,9 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Change user properties
 
-![peps-users-view](https://cloud.githubusercontent.com/assets/817369/6227009/eee5b4a8-b69a-11e4-8f79-868b97359b1d.png)
+To change users properties head to the People / Users section and select a user in the list. You can update user level, add or remove team membership, and provide with extra admin or super admin powers.
+
+![peps-users-view-001](https://cloud.githubusercontent.com/assets/817369/6227038/2e865c98-b69b-11e4-9d2a-5dc33df4b53d.png)
 
 ## Advanced features
 
