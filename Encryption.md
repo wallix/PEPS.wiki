@@ -2,7 +2,7 @@
 
 All connections between client and server are encrypted using TLS.
 
-### PEPS supports optional client-side encryption of messages and files.
+### PEPS supports optional _client-side_ encryption of messages and files.
 
 Encryption is transparent, and applied to all messages and files classified with an "Encrypted" class. We chose not to encrypt everything, as encryption prevents some features (full text search, deduplication, etc.). Encryption uses [TweetNaCl](https://github.com/dchest/tweetnacl-js) to implement *curve25519-xsalsa20-poly1305*.
 
