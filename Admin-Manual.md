@@ -36,6 +36,14 @@ To create a new class hit "New class" button in the Sidebar.
 
 ![peps-class-create-view-001](https://cloud.githubusercontent.com/assets/817369/6231758/ef504fde-b6c7-11e4-8dc9-7187d8755a17.png)
 
+Once created, you can change class propeties by clicking on the class in the classes list to view. In the edit form you can change class name, description, category and allow or disallow internet diffusion.
+
+![peps-class-view-001](https://cloud.githubusercontent.com/assets/817369/6232501/af223706-b6cc-11e4-9ece-6d6516e14673.png)
+
+You can also create Filters and view users who are using this class in the messages.
+
+![peps-class-users-view-001](https://cloud.githubusercontent.com/assets/817369/6232626/9913e7ce-b6cd-11e4-9113-77f2f4c8a13f.png)
+
 ## Change user properties
 
 To change users properties hit the People icon in the Topbar menu, then hit Users in the Sidebar menu. You can scroll throught the Users list, then select a user and view or edit his properties. You can update user level, add or remove team membership, and provide with extra admin or super admin powers via Edit form.
