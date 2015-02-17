@@ -22,6 +22,12 @@ Note that if you add users with team options in the Bulk upload field, they will
 
 To create a new team, hit the People icon in the Topbar menu, click on the Teams link in the Sidebar menu and then hit "New team" button in the Sidebar. Fill in the form fileds to create a new team.
 
+![peps-team-create-view-001](https://cloud.githubusercontent.com/assets/817369/6233383/af07652e-b6d2-11e4-8815-8f06ebd99540.png)
+
+Once a team is created, you can edit it or create a child team which will be displayed in the treeview.
+
+You can view a list of team users by hitting a Users button in the topbar menu of the right pane. Even more, you can view and edit user profiles. 
+
 ![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 
 ## Classification
