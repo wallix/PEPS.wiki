@@ -6,33 +6,36 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ### Create users via bulk upload
 
-To create users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload in the sidebar menu.
-you can quickly add users using the field.
+To create multiple users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload link in the sidebar menu. You can quickly add multiple users using the Bulk upload field.
 
 ![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6227219/16b3e62e-b69d-11e4-875c-3ec07ba9094d.png)
 
 ### Add a single user
 
-To create a single user, hit on the People icon in the Topbar menu, then hit on the Users in the sidebar menu. Click the New user button to view the form. Enter user name, email and password to create a new user account.
+To create a single user, hit on the People icon in the Topbar menu, then hit on the Users link in the sidebar menu. Click the New user button to view the form. Enter user name, email and password to create a new user account.
 
 ![peps-user-create-view-001](https://cloud.githubusercontent.com/assets/817369/6230463/4b3a3344-b6c0-11e4-965c-650441a13e0a.png)
 
 ### Create teams
 
-To create teams hit the People icon in the Topbar menu, then hit Teams in the Sidebar menu.
-Teams are automatically created if you create users with teams options via Bulk upload.
-To create a new team hit "New team" button in the Sidebar.
+Note that if you add users with team options in the Bulk upload field, they will be automatically created and added to the teams list.
+
+To create a new team, hit the People icon in the Topbar menu, click on the Teams link in the Sidebar menu and then hit "New team" button in the Sidebar. Fill in the form fileds to create a new team.
 
 ![peps-team-users-view-002](https://cloud.githubusercontent.com/assets/817369/6229806/b8ecde38-b6ba-11e4-95b1-d2981355bd9d.png)
 
 ## Classification
 
 Classes are used to protect communications. 
-By default open, internal, encrypted classes are created.
+By default, five classes are automatically created: 
+- *open* for external communications, 
+- *internal* for internal communications, 
+- *encrypted* for secure communications.  
+- *notify*
+- *attached*
 
-To create teams hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu.
-Team classes are automatically created if you create users with teams options via Bulk upload.
-To create a new class hit "New class" button in the Sidebar.
+Note that team classes are automatically created if you create users with teams options via Bulk upload.
+To create a new class, hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu and hit "New class" button. Fill in the form fileds to create a new class.
 
 ![peps-class-create-view-001](https://cloud.githubusercontent.com/assets/817369/6231758/ef504fde-b6c7-11e4-8dc9-7187d8755a17.png)
 
