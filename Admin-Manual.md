@@ -8,9 +8,9 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Change user properties
 
-To change users properties head to the People / Users section and select a user in the list. You can update user level, add or remove team membership, and provide with extra admin or super admin powers using edit form.
+To change users properties hit the People icon in the Topbar menu, then hit Users in the Sidebar menu. You can scroll throught the Users list, then select a user and view or edit his properties. You can update user level, add or remove team membership, and provide with extra admin or super admin powers via Edit form.
 
-You can also block this user, change his password or delete user using top right buttons.
+You can also block this user, change his/her password or delete user using top right buttons.
 
 ![peps-users-view-001](https://cloud.githubusercontent.com/assets/817369/6227038/2e865c98-b69b-11e4-9d2a-5dc33df4b53d.png)
 
