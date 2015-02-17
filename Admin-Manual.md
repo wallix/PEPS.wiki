@@ -4,7 +4,7 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Create users and teams
 
-To create users, hit on the Settings icon in hte Topbar menu, then hit on Bulk upload in the sidebar menu.
+To create users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload in the sidebar menu.
 you can quickly add users using the field.
 
 ![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6227219/16b3e62e-b69d-11e4-875c-3ec07ba9094d.png)
