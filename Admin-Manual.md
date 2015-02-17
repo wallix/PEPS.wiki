@@ -8,6 +8,8 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 ## Change user properties
 
+![peps-users-view](https://cloud.githubusercontent.com/assets/817369/6227009/eee5b4a8-b69a-11e4-8f79-868b97359b1d.png)
+
 ## Advanced features
 
 # Operation Manual
