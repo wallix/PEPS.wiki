@@ -37,7 +37,7 @@ By default, five classes are automatically created:
 Note that team classes are automatically created if you create users with teams options via Bulk upload.
 To create a new class, hit the Settings icon in the Topbar menu, then hit Classification in the Sidebar menu and hit "New class" button. 
 
-Fill in the name field. Description is optional. 
+Name your class. Description field is optional. 
 Choose "Not protected" if the class will be used for external communication and choose if you allow or disallow internet diffusion. 
 Choose "Restricted diffusion" if you tend to use this class for internal communication. You can associate this class to a particular team and choose to use encryption.
 
