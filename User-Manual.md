@@ -22,13 +22,22 @@ In your Profile settings, you can edit your name, photo, add extra email, phone,
 
 ### Labels
 
-
-
 # Contacts and Teams
 
-# Message View
+# Messages
+
+### Message view
 
 ![peps-message-view](https://cloud.githubusercontent.com/assets/817369/6250334/6355fd6e-b78d-11e4-9c61-c679ebc8f728.png)
 
-# Files
+### Compose
 
+![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
+
+# Dashboard 
+
+Dashboard allows to have a quick overview of what is going on in general and in team.
+
+![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/6250894/eba7440e-b790-11e4-81b4-07563471e895.png)
+
+# Files
