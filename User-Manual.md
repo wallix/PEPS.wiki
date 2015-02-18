@@ -22,6 +22,10 @@ In your Profile settings, you can edit your name, photo, add extra email, phone,
 
 ### Labels
 
+You can create personal labels for your messages, choose Shared category if you would like to share a label.
+
+![peps-user-labels-view](https://cloud.githubusercontent.com/assets/817369/6251738/ea1cd0e0-b795-11e4-96fa-e876759ecd53.png)
+
 # Contacts and Teams
 
 # Messages
