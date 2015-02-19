@@ -80,7 +80,7 @@ This manual details how to operate the PEPS server which is conveniently package
 
 ### SMTP
 
-In this initial public release, TLS is not activated by default for SMTP.
+By default, the SMTP services (both inbound and outbound) use the same TLS certificate as the HTTPS server.
 
 Test that your SMTP service is properly configured with tools such as [MXToolBox](http://mxtoolbox.com/diagnostic.aspx).
 
@@ -98,6 +98,7 @@ docker exec -it peps_mongod mongodump -h HOST -d webmail --out /data/backup/BACK
 ## PEPS Update
 
 Run `make update` to update the PEPS containers to the latest version. Your data is naturally untouched.
+In case the database schema evolves between versions, you should be notified of the changes to allow you to migrate data before applying the update.
 
 ## Power Users
 
@@ -106,3 +107,5 @@ You can open a mongo session to directly connect to the PEPS database backend by
 ```sh
 docker exec -it peps_mongod mongo
 ```
+
+## Scaling
