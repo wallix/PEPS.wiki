@@ -40,3 +40,11 @@ docker exec -it peps_mongod mongo
 ```
 
 ## Scaling
+
+PEPS can scale. Scaling boils down to three major things:
+
+1. Creating a distributed setup for MongoDb with [sharding](http://docs.mongodb.org/manual/sharding/)
+2. Creating a distributed setup for Solr with [SolrCloud](http://www.ngdata.com/a-first-exploration-of-solrcloud/)
+3. Configuring [haproxy](http://blog.haproxy.com/2012/03/29/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/) to handle the load
+
+Additionally, you may want to scale your SMTP service.
