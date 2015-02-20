@@ -6,7 +6,7 @@
 
 [[Developer Manual]]
 
-[[Operation Manual]]
+[[Operator Manual]]
 
 # FAQ
 
