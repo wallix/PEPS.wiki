@@ -6,5 +6,5 @@
 
 [[Developer Manual]]
 
-[[Operational Manual]]
+[[Operation Manual]]
 
