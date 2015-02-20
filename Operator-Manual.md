@@ -1,4 +1,4 @@
-# Operation Manual
+# Operator Manual
 
 This manual details how to operate the PEPS server which is conveniently packages using 5 Docker containers that are meant to be run on a single host or virtual machine:
 
