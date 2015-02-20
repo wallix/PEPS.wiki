@@ -8,3 +8,6 @@
 
 [[Operation Manual]]
 
+# FAQ
+
+[[FAQ]]
