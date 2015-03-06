@@ -4,7 +4,7 @@
 
 [[Admin Manual]]
 
-[[Developer Manual]]
+[[API & Developer Manual]]
 
 [[Operator Manual]]
 
