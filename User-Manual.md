@@ -49,4 +49,4 @@ Dashboard allows to have a quick overview of what is going on in general and in 
 ### History
 You can manage multiple versions of the same file and publish one of them without loosing previous versions.
 
-![screen shot 2015-04-01 at 12 11 48](https://cloud.githubusercontent.com/assets/817369/6938997/78c117be-d868-11e4-9a68-d26847fcf8ee.png)
+![peps-file-history](https://cloud.githubusercontent.com/assets/817369/6939207/8f6978a6-d86a-11e4-91fc-51df4a057cae.png)
