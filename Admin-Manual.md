@@ -8,7 +8,7 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 To create multiple users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload link in the sidebar menu. You can quickly add multiple users using the Bulk upload field.
 
-![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6227219/16b3e62e-b69d-11e4-875c-3ec07ba9094d.png)
+![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6960644/e48827dc-d924-11e4-9214-b8f8cf93aaeb.png)
 
 ### Add a single user
 
