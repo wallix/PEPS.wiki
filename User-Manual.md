@@ -2,7 +2,7 @@
 
 Landing on the home page you will see a sign in form. Use your email and password to sign in.
 
-![peps-user-signin](https://cloud.githubusercontent.com/assets/817369/6939276/38de2c1a-d86b-11e4-8c73-7bb8cfcb32fe.png)
+![peps-user-signin-view](https://cloud.githubusercontent.com/assets/817369/7046632/856c3e4a-de07-11e4-8a08-074e51c07cb8.png)
 
 # Settings
 
