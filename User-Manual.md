@@ -91,7 +91,7 @@ To create a new contact, hit the Create contact button in the Sidebar. Fill in t
 
 Dashboard allows to have a quick overview of what is going on in general and in team.
 
-![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/6250894/eba7440e-b790-11e4-81b4-07563471e895.png)
+![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/7517481/948ebf94-f4d5-11e4-98eb-06db45335a19.png)
 
 # Files
 
