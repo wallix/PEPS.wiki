@@ -79,6 +79,12 @@ Messages are organised in threads. You can reply, reply to all, forward message.
 
 ![peps-message-thread-view](https://cloud.githubusercontent.com/assets/817369/7519735/5878caec-f4e2-11e4-951f-4dc6a3a2c1a6.png)
 
+### Quick reply
+
+To reply quickly to a message, you can use Quick reply icon placed near the date.
+
+![peps-message-quick-reply-view](https://cloud.githubusercontent.com/assets/817369/7520837/052cf04a-f4ea-11e4-9b42-4d90efabbd9e.png)
+
 ### Organizing messages
 
 You can move a message to Archive, Trash or any custom created folder.
