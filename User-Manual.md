@@ -85,6 +85,18 @@ You can move a message to Archive, Trash or any custom created folder.
 
 ![peps-message-move-view](https://cloud.githubusercontent.com/assets/817369/7520039/2b023b64-f4e4-11e4-90a9-b244b8996424.png)
 
+### Sent messages Read/Unread status
+
+For Sent messages you can view the status.
+If a message was read it will be indicated.
+
+![peps-message-sent-read-view](https://cloud.githubusercontent.com/assets/817369/7520795/a5621154-f4e9-11e4-965b-993bbced49f0.png)
+
+If a message was not read it will be able to modify it.
+
+![peps-message-sent-unread-view](https://cloud.githubusercontent.com/assets/817369/7520796/a564ea8c-f4e9-11e4-84f5-3547cc0b7b95.png)
+
+
 ## Files
 
 ### Folders
