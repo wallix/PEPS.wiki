@@ -27,7 +27,7 @@ Save your changes by clicking Save button.
 
 ### Signature
 
-You can easily set your signature by entering text in the Signature field in your profile settings.
+You can easily set your signature by filling out Signature field in your profile settings.
 
 ![peps-user-profile-settings-signature-view](https://cloud.githubusercontent.com/assets/817369/7513288/462f5c0e-f4b3-11e4-9cf8-253087ceca7d.png)
 
