@@ -63,7 +63,9 @@ To change users properties hit the People icon in the Topbar menu, then hit User
 
 You can also block this user, change his/her password or delete user using top right buttons.
 
-![peps-users-view-001](https://cloud.githubusercontent.com/assets/817369/6227038/2e865c98-b69b-11e4-9d2a-5dc33df4b53d.png)
+![peps-admin-users-view](https://cloud.githubusercontent.com/assets/817369/7517819/771c7cf6-f4d7-11e4-8c8f-5a48aa171532.png)
+
+![peps-admin-users-add-team-view](https://cloud.githubusercontent.com/assets/817369/7517818/770d7eb8-f4d7-11e4-91f3-38e405b2ee5c.png)
 
 ## Advanced features
 
