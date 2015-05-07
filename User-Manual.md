@@ -53,6 +53,8 @@ At any moment you can edit your label by simply clicking on it and filling the f
 
 # Contacts and Teams
 
+![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
+
 # Messages
 
 ### Message view
