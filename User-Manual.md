@@ -96,8 +96,13 @@ To block a contact hit the Block button in the bottom right corner of the contac
 # Dashboard 
 
 Dashboard allows to have a quick overview of what is going on in general and in team.
+By default, dashboard displays all events ordered by date.
 
 ![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/7517481/948ebf94-f4d5-11e4-98eb-06db45335a19.png)
+
+You can see only Team events by clicking on the team name in the Sidebar menu.
+
+![peps-dashboard-teams-view](https://cloud.githubusercontent.com/assets/817369/7518493/9c769fdc-f4db-11e4-866e-a856a30f1691.png)
 
 # Files
 
