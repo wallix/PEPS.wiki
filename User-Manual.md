@@ -4,6 +4,14 @@ Landing on the home page you will see a sign in form. Use your email and passwor
 
 ![peps-signin-view](https://cloud.githubusercontent.com/assets/817369/7512295/5f1d59a2-f4ac-11e4-8389-ca4635874371.png)
 
+## Sign up
+
+If user sign up is enabled, you will see the link below sign in form. Click on it to view the sign up form.
+
+![peps-signin-signup-view](https://cloud.githubusercontent.com/assets/817369/7520769/6f764fc4-f4e9-11e4-834f-cb655f1d76c8.png)
+
+![peps-signup-view](https://cloud.githubusercontent.com/assets/817369/7520745/37abb3b8-f4e9-11e4-90b3-c6a1b0f86fd4.png)
+
 ## Dashboard 
 
 Dashboard allows to have a quick overview of what is going on in general and in team.
