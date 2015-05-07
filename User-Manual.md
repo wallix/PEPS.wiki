@@ -59,7 +59,13 @@ At any moment you can edit your label by simply clicking on it and filling the f
 
 # Contacts and Teams
 
+### Contacts
+
+To view your contacts hit the People icon in the Topbar and select Contacts in the Sidebar menu.
+
 ![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
+
+### Teams
 
 Teams are listed in the sidebar under Team Contacts section. By clicking on a team, you can view contacts of this team.
 
