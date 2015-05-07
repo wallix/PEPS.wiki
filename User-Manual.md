@@ -12,7 +12,7 @@ To edit User settings, hit on the default user icon in the right top corner of t
 
 In your Profile settings, you can edit your name, photo, add extra email, phone, address and company files using Add field button, you can also change you password. 
 
-![peps-user-profile-photo-chooser-view](https://cloud.githubusercontent.com/assets/817369/6249689/24b7ea12-b789-11e4-9d92-8e0b373b98ad.png)
+![peps-user-profile-settings-view](https://cloud.githubusercontent.com/assets/817369/7512356/ab5f32cc-f4ac-11e4-8915-75538d19d5a7.png)
 
 ### Signature
 
