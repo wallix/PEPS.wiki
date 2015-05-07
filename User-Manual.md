@@ -71,6 +71,12 @@ Teams are listed in the sidebar under Team Contacts section. By clicking on a te
 
 ![peps-contacts-team-view](https://cloud.githubusercontent.com/assets/817369/7516899/4de5da3a-f4d2-11e4-93df-e07a3b6cb02a.png)
 
+### Create a new contact
+
+To create a new contact, hit the Create contact button in the Sidebar. Fill in the name field and add email, address, phone and company if you like.
+
+![peps-contacts-create-view](https://cloud.githubusercontent.com/assets/817369/7517045/0ce4c32e-f4d3-11e4-948f-5d0c7385f792.png)
+
 # Messages
 
 ### Message view
