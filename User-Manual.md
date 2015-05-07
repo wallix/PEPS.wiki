@@ -61,6 +61,10 @@ At any moment you can edit your label by simply clicking on it and filling the f
 
 ![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
 
+Teams are listed in the sidebar under Team Contacts section. By clicking on a team, you can view contacts of this team.
+
+![peps-contacts-team-view](https://cloud.githubusercontent.com/assets/817369/7516899/4de5da3a-f4d2-11e4-93df-e07a3b6cb02a.png)
+
 # Messages
 
 ### Message view
