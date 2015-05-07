@@ -25,6 +25,12 @@ To change your password click on the Change Password button, enter your old and 
 
 ![peps-user-profile-settings-change-password-view](https://cloud.githubusercontent.com/assets/817369/7513003/3f340cee-f4b1-11e4-9fd7-b73c788e5be4.png)
 
+### Display settings
+
+Click on the Display link in the Sidebar menu. In this section you can set interface parameters, refresh folders, set language etc.
+
+![peps-user-profile-settings-display-view](https://cloud.githubusercontent.com/assets/817369/7516742/83b4d338-f4d1-11e4-8c0b-8986848990b8.png)
+
 ### Signature
 
 You can easily set your signature by filling out Signature field in your profile settings.
