@@ -10,11 +10,18 @@ To edit User settings, hit on the default user icon in the right top corner of t
 
 ### Profile settings
 
-![peps-user-profile-settings-view](https://cloud.githubusercontent.com/assets/817369/7512725/2edd8e44-f4af-11e4-902b-66c85797f7da.png)
-
 In your Profile settings, you can edit your name, photo, add extra email, phone, address and company files using Add field button, you can also change you password. 
 
-![peps-user-profile-settings-picture-view](https://cloud.githubusercontent.com/assets/817369/7512727/313149ce-f4af-11e4-85c1-436820b1d962.png)
+![peps-user-profile-settings-view](https://cloud.githubusercontent.com/assets/817369/7512997/3ad7b6f0-f4b1-11e4-85ff-ea0863dc263c.png)
+
+To change picture, click on the default image and choose a picture from the list.
+If you don't have any file uploaded yet, go to Files and upload a picture file.
+
+![peps-user-profile-settings-picture-view](https://cloud.githubusercontent.com/assets/817369/7512999/3d17862a-f4b1-11e4-8204-76c4ffcff747.png)
+
+To change your password click on the Change Password button, enter your old and new passwords in the dialog form.
+
+![peps-user-profile-settings-change-password-view](https://cloud.githubusercontent.com/assets/817369/7513003/3f340cee-f4b1-11e4-9fd7-b73c788e5be4.png)
 
 ### Signature
 
