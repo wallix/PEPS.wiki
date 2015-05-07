@@ -4,6 +4,43 @@ Landing on the home page you will see a sign in form. Use your email and passwor
 
 ![peps-signin-view](https://cloud.githubusercontent.com/assets/817369/7512295/5f1d59a2-f4ac-11e4-8389-ca4635874371.png)
 
+# Dashboard 
+
+Dashboard allows to have a quick overview of what is going on in general and in team.
+By default, dashboard displays all events ordered by date.
+
+![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/7517481/948ebf94-f4d5-11e4-98eb-06db45335a19.png)
+
+You can see only Team events by clicking on the team name in the Sidebar menu.
+
+![peps-dashboard-teams-view](https://cloud.githubusercontent.com/assets/817369/7518565/0e803ee4-f4dc-11e4-8339-9829243930b6.png)
+
+# Contacts and Teams
+
+### Contacts
+
+To view your contacts hit the People icon in the Topbar and select Contacts in the Sidebar menu.
+
+![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
+
+### Teams
+
+Teams are listed in the sidebar under Team Contacts section. By clicking on a team, you can view contacts of this team.
+
+![peps-contacts-team-view](https://cloud.githubusercontent.com/assets/817369/7516899/4de5da3a-f4d2-11e4-93df-e07a3b6cb02a.png)
+
+### Create a new contact
+
+To create a new contact, hit the Create contact button in the Sidebar. Fill in the name field and add email, address, phone and company if you like.
+
+![peps-contacts-create-view](https://cloud.githubusercontent.com/assets/817369/7517045/0ce4c32e-f4d3-11e4-948f-5d0c7385f792.png)
+
+### Block contact
+
+To block a contact hit the Block button in the bottom right corner of the contact form. You will see a notification message confirming your action. Block button will be replaced with Unblock button. To unblock the contact simply click on Unblock button.
+
+![peps-contacts-block-view](https://cloud.githubusercontent.com/assets/817369/7517614/5e7e2dd0-f4d6-11e4-9db2-02e690d49ea4.png)
+
 # Settings
 
 To edit User settings, hit on the default user icon in the right top corner of the Topbar, then select Setting in the dropdown menu.
@@ -57,31 +94,7 @@ At any moment you can edit your label by simply clicking on it and filling the f
 
 ![peps-user-profile-settings-label-edit-view](https://cloud.githubusercontent.com/assets/817369/7515858/fa37889a-f4ca-11e4-943c-06ccaedaac7f.png)
 
-# Contacts and Teams
 
-### Contacts
-
-To view your contacts hit the People icon in the Topbar and select Contacts in the Sidebar menu.
-
-![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
-
-### Teams
-
-Teams are listed in the sidebar under Team Contacts section. By clicking on a team, you can view contacts of this team.
-
-![peps-contacts-team-view](https://cloud.githubusercontent.com/assets/817369/7516899/4de5da3a-f4d2-11e4-93df-e07a3b6cb02a.png)
-
-### Create a new contact
-
-To create a new contact, hit the Create contact button in the Sidebar. Fill in the name field and add email, address, phone and company if you like.
-
-![peps-contacts-create-view](https://cloud.githubusercontent.com/assets/817369/7517045/0ce4c32e-f4d3-11e4-948f-5d0c7385f792.png)
-
-### Block contact
-
-To block a contact hit the Block button in the bottom right corner of the contact form. You will see a notification message confirming your action. Block button will be replaced with Unblock button. To unblock the contact simply click on Unblock button.
-
-![peps-contacts-block-view](https://cloud.githubusercontent.com/assets/817369/7517614/5e7e2dd0-f4d6-11e4-9db2-02e690d49ea4.png)
 
 # Messages
 
@@ -93,16 +106,6 @@ To block a contact hit the Block button in the bottom right corner of the contac
 
 ![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
 
-# Dashboard 
-
-Dashboard allows to have a quick overview of what is going on in general and in team.
-By default, dashboard displays all events ordered by date.
-
-![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/7517481/948ebf94-f4d5-11e4-98eb-06db45335a19.png)
-
-You can see only Team events by clicking on the team name in the Sidebar menu.
-
-![peps-dashboard-teams-view](https://cloud.githubusercontent.com/assets/817369/7518493/9c769fdc-f4db-11e4-866e-a856a30f1691.png)
 
 # Files
 
