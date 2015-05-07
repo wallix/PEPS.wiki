@@ -17,7 +17,7 @@ In your Profile settings, you can edit your name, photo, add extra email, phone,
 To change picture, click on the default image and choose a picture from the list.
 If you don't have any file uploaded yet, go to Files and upload a picture file.
 
-![peps-user-profile-settings-picture-view](https://cloud.githubusercontent.com/assets/817369/7512999/3d17862a-f4b1-11e4-8204-76c4ffcff747.png)
+![peps-user-profile-settings-picture-view](https://cloud.githubusercontent.com/assets/817369/7513201/ad388be2-f4b2-11e4-9dcd-7619def3e0fd.png)
 
 To change your password click on the Change Password button, enter your old and new passwords in the dialog form.
 
