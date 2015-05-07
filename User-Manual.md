@@ -27,7 +27,9 @@ Save your changes by clicking Save button.
 
 ### Signature
 
-![peps-user-profile-signature-view](https://cloud.githubusercontent.com/assets/817369/6249941/e7d6d37c-b78a-11e4-9052-294875bc9075.png)
+You can easily set your signature by entering text in the Signature field in your profile settings.
+
+![peps-user-profile-settings-signature-view](https://cloud.githubusercontent.com/assets/817369/7513288/462f5c0e-f4b3-11e4-9cf8-253087ceca7d.png)
 
 ### Folders
 
