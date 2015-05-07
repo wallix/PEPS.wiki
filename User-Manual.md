@@ -33,6 +33,14 @@ You can easily set your signature by filling out Signature field in your profile
 
 ### Folders
 
+To view and edit your personal folders, hit the Folders link in the Sidebar. Simply click on a folder to edit its name. To delete a folder click on Minus icon at the right of the folder name. beware not to delete a folder which is in use.
+
+![peps-user-profile-settings-folders-view](https://cloud.githubusercontent.com/assets/817369/7515708/a2a609e0-f4c9-11e4-9922-0a381cb6cfec.png)
+
+To create a new custom folder, hit the Create Folder button in the Sidebar. Fill in the folder name in the form and hit Create button.
+
+![peps-user-profile-settings-folder-create-view](https://cloud.githubusercontent.com/assets/817369/7515707/a2a51b84-f4c9-11e4-9028-e8706bd7f20c.png)
+
 ### Labels
 
 You can create personal labels for your messages, choose Shared category if you would like to share a label.
