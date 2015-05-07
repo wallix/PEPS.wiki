@@ -79,7 +79,7 @@ To create a new contact, hit the Create contact button in the Sidebar. Fill in t
 
 ### Block contact
 
-To block a contact hit the Block button in the bottom right corner of the contact form. The message will appear to confirm your action.
+To block a contact hit the Block button in the bottom right corner of the contact form. You will see a notification message confirming your action. Block button will be replaced with Unblock button. To unblock the contact simply click on Unblock button.
 
 ![peps-contacts-block-view](https://cloud.githubusercontent.com/assets/817369/7517614/5e7e2dd0-f4d6-11e4-9db2-02e690d49ea4.png)
 
@@ -100,8 +100,6 @@ Dashboard allows to have a quick overview of what is going on in general and in 
 ![peps-dashboard-view](https://cloud.githubusercontent.com/assets/817369/7517481/948ebf94-f4d5-11e4-98eb-06db45335a19.png)
 
 # Files
-
-
 
 ![peps-files-view](https://cloud.githubusercontent.com/assets/817369/7517512/c5f4153e-f4d5-11e4-8dd1-8e5c8e78f47a.png)
 
