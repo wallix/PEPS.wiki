@@ -49,13 +49,13 @@ Message view is organised in two columns: list of messages ordered by date on th
 
 To compose a message, hit the Compose button in the Sidebar menu. In the To field start entering first letters to see autocompletion. Enter subject and set label.
 
-![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
+![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/7519979/d0b5b820-f4e3-11e4-8c2c-5e0b48344077.png)
 
 ### Attach files
 
 You can choose form upload files or upload a new file.
 
-
+![peps-message-compose-attach-view](https://cloud.githubusercontent.com/assets/817369/7519985/ddd10348-f4e3-11e4-90a0-0cf9bf31cb38.png)
 
 ### Fullscreen
 
