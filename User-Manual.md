@@ -23,6 +23,8 @@ To change your password click on the Change Password button, enter your old and 
 
 ![peps-user-profile-settings-change-password-view](https://cloud.githubusercontent.com/assets/817369/7513003/3f340cee-f4b1-11e4-9fd7-b73c788e5be4.png)
 
+Save your changes by clicking Save button.
+
 ### Signature
 
 ![peps-user-profile-signature-view](https://cloud.githubusercontent.com/assets/817369/6249941/e7d6d37c-b78a-11e4-9052-294875bc9075.png)
