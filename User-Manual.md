@@ -77,6 +77,12 @@ To create a new contact, hit the Create contact button in the Sidebar. Fill in t
 
 ![peps-contacts-create-view](https://cloud.githubusercontent.com/assets/817369/7517045/0ce4c32e-f4d3-11e4-948f-5d0c7385f792.png)
 
+### Block contact
+
+To block a contact hit the Block button in the bottom right corner of the contact form. The message will appear to confirm your action.
+
+![peps-contacts-block-view](https://cloud.githubusercontent.com/assets/817369/7517614/5e7e2dd0-f4d6-11e4-9db2-02e690d49ea4.png)
+
 # Messages
 
 ### Message view
