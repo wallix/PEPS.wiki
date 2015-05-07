@@ -111,6 +111,10 @@ You can move a message to Archive, Trash or any custom created folder.
 
 ![peps-message-move-view](https://cloud.githubusercontent.com/assets/817369/7520039/2b023b64-f4e4-11e4-90a9-b244b8996424.png)
 
+### Folder creation
+
+To create a new folder click on the Plus icon on the right of the Folders heading in the Sidebar.
+
 ### Sent messages Read/Unread status
 
 For Sent messages you can view the status.
