@@ -1,10 +1,10 @@
-# Sign in
+## Sign in
 
 Landing on the home page you will see a sign in form. Use your email and password to sign in.
 
 ![peps-signin-view](https://cloud.githubusercontent.com/assets/817369/7512295/5f1d59a2-f4ac-11e4-8389-ca4635874371.png)
 
-# Dashboard 
+## Dashboard 
 
 Dashboard allows to have a quick overview of what is going on in general and in team.
 By default, dashboard displays all events ordered by date.
@@ -15,7 +15,7 @@ You can see only Team events by clicking on the team name in the Sidebar menu.
 
 ![peps-dashboard-teams-view](https://cloud.githubusercontent.com/assets/817369/7518565/0e803ee4-f4dc-11e4-8339-9829243930b6.png)
 
-# Contacts and Teams
+## Contacts and Teams
 
 ### Contacts
 
@@ -41,7 +41,7 @@ To block a contact hit the Block button in the bottom right corner of the contac
 
 ![peps-contacts-block-view](https://cloud.githubusercontent.com/assets/817369/7517614/5e7e2dd0-f4d6-11e4-9db2-02e690d49ea4.png)
 
-# Messages
+## Messages
 
 ### Message view
 
@@ -52,7 +52,7 @@ To block a contact hit the Block button in the bottom right corner of the contac
 ![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
 
 
-# Files
+## Files
 
 ### Folders
 
@@ -79,7 +79,7 @@ You can manage multiple versions of the same file and publish one of them withou
 
 ![peps-file-history](https://cloud.githubusercontent.com/assets/817369/6939207/8f6978a6-d86a-11e4-91fc-51df4a057cae.png)
 
-# Settings
+## Settings
 
 To edit User settings, hit on the default user icon in the right top corner of the Topbar, then select Setting in the dropdown menu.
 
