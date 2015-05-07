@@ -95,6 +95,14 @@ Dashboard allows to have a quick overview of what is going on in general and in 
 
 # Files
 
+
+
+![peps-files-view](https://cloud.githubusercontent.com/assets/817369/7517512/c5f4153e-f4d5-11e4-8dd1-8e5c8e78f47a.png)
+
+To file a file click on the file line and choose Move option in the actions menu displayed on the top right of the files table.
+
+![peps-files-move-view](https://cloud.githubusercontent.com/assets/817369/7517513/c5f433e8-f4d5-11e4-9135-9c046b0d6461.png)
+
 ### History
 You can manage multiple versions of the same file and publish one of them without loosing previous versions.
 
