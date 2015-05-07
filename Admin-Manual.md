@@ -8,7 +8,7 @@ In this section, we cover all aspects of administration within a running PEPS se
 
 To create multiple users, hit on the Settings icon in the Topbar menu, then hit on Bulk upload link in the sidebar menu. You can quickly add multiple users using the Bulk upload field.
 
-![peps-bulk-import-view](https://cloud.githubusercontent.com/assets/817369/6960644/e48827dc-d924-11e4-9214-b8f8cf93aaeb.png)
+![peps-admin-bulk-upload-view](https://cloud.githubusercontent.com/assets/817369/7520688/cb73affc-f4e8-11e4-89ec-3aefb0fe186a.png)
 
 ### Add a single user
 
@@ -59,7 +59,7 @@ You can also create Filters and view users who are using this class in the messa
 
 ## Change user properties
 
-To change users properties hit the People icon in the Topbar menu, then hit Users in the Sidebar menu. You can scroll throught the Users list, then select a user and view or edit his properties. You can update user level, add or remove team membership, and provide with extra admin or super admin powers via Edit form.
+To change users properties hit the People icon in the Topbar menu, then hit Users in the Sidebar menu. You can scroll through the Users list, then select a user and view or edit his properties. You can update user level, add or remove team membership, and provide with extra admin or super admin powers via Edit form.
 
 You can also block this user, change his/her password or delete user using top right buttons.
 
@@ -69,3 +69,6 @@ You can also block this user, change his/her password or delete user using top r
 
 ## Advanced features
 
+You can create an app like chat and display it inside PEPS.
+
+![peps-admin-apps-view](https://cloud.githubusercontent.com/assets/817369/7520729/0dd20b6e-f4e9-11e4-9229-9d674b2a9d38.png)
