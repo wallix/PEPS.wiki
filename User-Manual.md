@@ -72,7 +72,15 @@ To move a file to another folder, click on the file line and choose Move option 
 
 ![peps-files-view](https://cloud.githubusercontent.com/assets/817369/7517512/c5f4153e-f4d5-11e4-8dd1-8e5c8e78f47a.png)
 
-![peps-files-move-view](https://cloud.githubusercontent.com/assets/817369/7517513/c5f433e8-f4d5-11e4-9135-9c046b0d6461.png)
+![peps-files-move-view](https://cloud.githubusercontent.com/assets/817369/7519010/d14be070-f4de-11e4-9a98-4e1999b6e09c.png)
+
+### Renaming files, folders
+
+![peps-files-rename-view](https://cloud.githubusercontent.com/assets/817369/7519008/cd1d0d3a-f4de-11e4-9a01-dd24eafa4eec.png)
+
+### Creating a link to a file, folder
+
+![peps-files-folder-create-view](https://cloud.githubusercontent.com/assets/817369/7519036/05c6efd4-f4df-11e4-95c3-2a1282132cc3.png)
 
 ### History
 You can manage multiple versions of the same file and publish one of them without loosing previous versions.
