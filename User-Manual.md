@@ -55,6 +55,12 @@ Message view is organised in two columns: list of messages ordered by date on th
 
 ![peps-message-view](https://cloud.githubusercontent.com/assets/817369/7520629/53915714-f4e8-11e4-8ad5-26065cdd9675.png)
 
+### Message info
+
+To view the message info, such as sender, date, labels click on the chevron icon placed on the right of the recipient name. You can add labels to a message.
+
+![peps-message-details-view](https://cloud.githubusercontent.com/assets/817369/7520935/a3128662-f4ea-11e4-9530-c79d216b11f8.png)
+
 ### Compose
 
 To compose a message, hit the Compose button in the Sidebar menu. In the To field start entering first letters to see autocompletion. Enter subject and set label.
@@ -77,13 +83,27 @@ To enter Fullscreen view, hit the expand icon in the top right corner of the com
 
 Messages are organised in threads. You can reply, reply to all, forward message.
 
-![peps-message-thread-view](https://cloud.githubusercontent.com/assets/817369/7519735/5878caec-f4e2-11e4-951f-4dc6a3a2c1a6.png)
+![peps-message-thread-view](https://cloud.githubusercontent.com/assets/817369/7520902/6d70bace-f4ea-11e4-81ff-c9d4a69a43f7.png)
 
 ### Quick reply
 
 To reply quickly to a message, you can use Quick reply icon placed near the date.
 
 ![peps-message-quick-reply-view](https://cloud.githubusercontent.com/assets/817369/7520837/052cf04a-f4ea-11e4-9b42-4d90efabbd9e.png)
+
+
+### Forward message
+
+To forward a message simply click on the Forward arrow icon in the top right corner.
+
+![peps-message-forward-view](https://cloud.githubusercontent.com/assets/817369/7520926/93aaae70-f4ea-11e4-9273-79e6689556c8.png)
+
+### Download attached file
+
+To download attached file click on it
+
+![peps-message-file-download-view](https://cloud.githubusercontent.com/assets/817369/7520933/9ba979b2-f4ea-11e4-9ba1-e37c624f1986.png)
+
 
 ### Organizing messages
 
