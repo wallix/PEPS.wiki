@@ -45,7 +45,11 @@ To create a new custom folder, hit the Create Folder button in the Sidebar. Fill
 
 You can create personal labels for your messages, choose Shared category if you would like to share a label.
 
-![peps-user-labels-view](https://cloud.githubusercontent.com/assets/817369/6251738/ea1cd0e0-b795-11e4-96fa-e876759ecd53.png)
+![peps-user-profile-settings-label-create-view](https://cloud.githubusercontent.com/assets/817369/7515795/6330f4ae-f4ca-11e4-93b5-331b0a1f9af2.png)
+
+At any moment you can edit your label by simply clicking on it and filling the form.
+
+![peps-user-profile-settings-label-edit-view](https://cloud.githubusercontent.com/assets/817369/7515796/6337065a-f4ca-11e4-92dd-ab660eb29e53.png)
 
 # Contacts and Teams
 
