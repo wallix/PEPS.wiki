@@ -43,13 +43,31 @@ To block a contact hit the Block button in the bottom right corner of the contac
 
 ## Messages
 
-### Message view
-
-![peps-message-view](https://cloud.githubusercontent.com/assets/817369/6250334/6355fd6e-b78d-11e4-9c61-c679ebc8f728.png)
+Message view is organised in two columns: list of messages ordered by date on the left and message viewer on the right. You can scroll through the messages list and click on a message to view it.
 
 ### Compose
 
+To compose a message, hit the Compose button in the Sidebar menu. In the To field start entering first letters to see autocompletion. Enter subject and set label.
+
 ![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
+
+### Attach files
+
+You can choose form upload files or upload a new file.
+
+
+
+### Fullscreen
+
+To enter Fullscreen view, hit the expand icon in the top right corner of the compose dialog. To close expanded view click on the shrink icon.
+
+![peps-message-compose-fullscreen-view](https://cloud.githubusercontent.com/assets/817369/7519745/6d2964e2-f4e2-11e4-876d-b12b909328a6.png)
+
+### Threads
+
+Messages are organised in threads. You can reply, reply to all, forward message.
+
+![peps-message-thread-view](https://cloud.githubusercontent.com/assets/817369/7519735/5878caec-f4e2-11e4-951f-4dc6a3a2c1a6.png)
 
 
 ## Files
