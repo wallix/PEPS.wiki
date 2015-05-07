@@ -82,6 +82,10 @@ To move a file to another folder, click on the file line and choose Move option 
 
 ![peps-files-folder-create-view](https://cloud.githubusercontent.com/assets/817369/7519036/05c6efd4-f4df-11e4-95c3-2a1282132cc3.png)
 
+### Sharing folders
+
+![peps-files-share-view](https://cloud.githubusercontent.com/assets/817369/7519700/020a3fe2-f4e2-11e4-8a1d-93f1656d6f51.png)
+
 ### History
 You can manage multiple versions of the same file and publish one of them without loosing previous versions.
 
