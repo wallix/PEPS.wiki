@@ -45,7 +45,7 @@ To block a contact hit the Block button in the bottom right corner of the contac
 
 Message view is organised in two columns: list of messages ordered by date on the left and message viewer on the right. You can scroll through the messages list and click on a message to view it.
 
-![peps-message-view](https://cloud.githubusercontent.com/assets/817369/7520165/07923494-f4e5-11e4-9300-d82e36b33c5f.png)
+![peps-message-view](https://cloud.githubusercontent.com/assets/817369/7520629/53915714-f4e8-11e4-8ad5-26065cdd9675.png)
 
 ### Compose
 
