@@ -47,7 +47,7 @@ You can create personal labels for your messages, choose Shared category if you 
 
 At any moment you can edit your label by simply clicking on it and filling the form.
 
-![peps-user-profile-settings-label-edit-view](https://cloud.githubusercontent.com/assets/817369/7515796/6337065a-f4ca-11e4-92dd-ab660eb29e53.png)
+![peps-user-profile-settings-label-edit-view](https://cloud.githubusercontent.com/assets/817369/7515858/fa37889a-f4ca-11e4-943c-06ccaedaac7f.png)
 
 # Contacts and Teams
 
