@@ -17,25 +17,25 @@ You can see only Team events by clicking on the team name in the Sidebar menu.
 
 # Contacts and Teams
 
-## Contacts
+### Contacts
 
 To view your contacts hit the People icon in the Topbar and select Contacts in the Sidebar menu.
 
 ![peps-contacts-view](https://cloud.githubusercontent.com/assets/817369/7516660/17c82224-f4d1-11e4-9d77-5b5fff8a0ac6.png)
 
-## Teams
+### Teams
 
 Teams are listed in the sidebar under Team Contacts section. By clicking on a team, you can view contacts of this team.
 
 ![peps-contacts-team-view](https://cloud.githubusercontent.com/assets/817369/7516899/4de5da3a-f4d2-11e4-93df-e07a3b6cb02a.png)
 
-## Create a new contact
+### Create a new contact
 
 To create a new contact, hit the Create contact button in the Sidebar. Fill in the name field and add email, address, phone and company if you like.
 
 ![peps-contacts-create-view](https://cloud.githubusercontent.com/assets/817369/7517045/0ce4c32e-f4d3-11e4-948f-5d0c7385f792.png)
 
-## Block contact
+### Block contact
 
 To block a contact hit the Block button in the bottom right corner of the contact form. You will see a notification message confirming your action. Block button will be replaced with Unblock button. To unblock the contact simply click on Unblock button.
 
@@ -43,30 +43,30 @@ To block a contact hit the Block button in the bottom right corner of the contac
 
 # Messages
 
-## Message view
+### Message view
 
 ![peps-message-view](https://cloud.githubusercontent.com/assets/817369/6250334/6355fd6e-b78d-11e4-9c61-c679ebc8f728.png)
 
-## Compose
+### Compose
 
 ![peps-message-compose-view](https://cloud.githubusercontent.com/assets/817369/6251029/cb492c58-b791-11e4-9fde-71597ac9a705.png)
 
 
 # Files
 
-## Folders
+### Folders
 
 By default, five folders are created: Documents, Pictures, Downloads, Attached, Shared.
 
 ![peps-files-folders-defaut-view](https://cloud.githubusercontent.com/assets/817369/7518340/9a9cfd10-f4da-11e4-85b7-3e4aeea26001.png)
 
-## Upload file
+### Upload file
 
 To upload a new file, click the File Upload button in the Sidebar. Select label, then click on the Select button and choose file(s) to upload, then all files selected, click Upload button. Note, that the file will be uploaded to the current folder, so if you'd like to upload file to the particular folder, you should go to this folder first. Or you can upload file to whatever folder and move it the a proper folder later.
 
 ![peps-files-upload-view](https://cloud.githubusercontent.com/assets/817369/7518209/f0550c4e-f4d9-11e4-83aa-b2e9b9d5f0dd.png)
 
-## Organizing files and folders
+### Organizing files and folders
 
 To move a file to another folder, click on the file line and choose Move option in the actions menu displayed on the top right of the files table.
 
@@ -74,7 +74,7 @@ To move a file to another folder, click on the file line and choose Move option 
 
 ![peps-files-move-view](https://cloud.githubusercontent.com/assets/817369/7517513/c5f433e8-f4d5-11e4-9135-9c046b0d6461.png)
 
-## History
+### History
 You can manage multiple versions of the same file and publish one of them without loosing previous versions.
 
 ![peps-file-history](https://cloud.githubusercontent.com/assets/817369/6939207/8f6978a6-d86a-11e4-91fc-51df4a057cae.png)
@@ -83,7 +83,7 @@ You can manage multiple versions of the same file and publish one of them withou
 
 To edit User settings, hit on the default user icon in the right top corner of the Topbar, then select Setting in the dropdown menu.
 
-## Profile settings
+### Profile settings
 
 ![peps-user-profile-settings-menu-view](https://cloud.githubusercontent.com/assets/817369/7516605/c9d0a23a-f4d0-11e4-8de3-4982f0a8d74e.png)
 
@@ -100,19 +100,19 @@ To change your password click on the Change Password button, enter your old and 
 
 ![peps-user-profile-settings-change-password-view](https://cloud.githubusercontent.com/assets/817369/7513003/3f340cee-f4b1-11e4-9fd7-b73c788e5be4.png)
 
-## Display settings
+### Display settings
 
 Click on the Display link in the Sidebar menu. In this section you can set interface parameters, refresh folders, set language etc.
 
 ![peps-user-profile-settings-display-view](https://cloud.githubusercontent.com/assets/817369/7516742/83b4d338-f4d1-11e4-8c0b-8986848990b8.png)
 
-## Signature
+### Signature
 
 You can easily set your signature by filling out Signature field in your profile settings.
 
 ![peps-user-profile-settings-signature-view](https://cloud.githubusercontent.com/assets/817369/7513288/462f5c0e-f4b3-11e4-9cf8-253087ceca7d.png)
 
-## Folders
+### Folders
 
 To view and edit your personal folders, hit the Folders link in the Sidebar. Simply click on a folder to edit its name. To delete a folder click on Minus icon at the right of the folder name. Beware not to delete a folder which is in use.
 
@@ -122,7 +122,7 @@ To create a new custom folder, hit the Create Folder button in the Sidebar. Fill
 
 ![peps-user-profile-settings-folder-create-view](https://cloud.githubusercontent.com/assets/817369/7515707/a2a51b84-f4c9-11e4-9028-e8706bd7f20c.png)
 
-## Labels
+### Labels
 
 You can create personal labels for your messages, choose Shared category if you would like to share a label.
 
