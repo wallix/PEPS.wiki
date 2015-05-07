@@ -101,11 +101,21 @@ Dashboard allows to have a quick overview of what is going on in general and in 
 
 # Files
 
-![peps-files-view](https://cloud.githubusercontent.com/assets/817369/7517512/c5f4153e-f4d5-11e4-8dd1-8e5c8e78f47a.png)
+### Folders
 
-To upload a new file, click the File Upload button in the Sidebar. Select label, then click on the Select button and choose file(s) to upload, then all files selected, click Upload button.
+By default, five folders are created: Documents, Pictures, Downloads, Attached, Shared.
+
+![peps-files-folders-defaut-view](https://cloud.githubusercontent.com/assets/817369/7518340/9a9cfd10-f4da-11e4-85b7-3e4aeea26001.png)
+
+### Upload file
+
+To upload a new file, click the File Upload button in the Sidebar. Select label, then click on the Select button and choose file(s) to upload, then all files selected, click Upload button. Note, that the file will be uploaded to the current folder, so if you'd like to upload file to the particular folder, you should go to this folder first. Or you can upload file to whatever folder and move it the a proper folder later.
 
 ![peps-files-upload-view](https://cloud.githubusercontent.com/assets/817369/7518209/f0550c4e-f4d9-11e4-83aa-b2e9b9d5f0dd.png)
+
+![peps-files-view](https://cloud.githubusercontent.com/assets/817369/7517512/c5f4153e-f4d5-11e4-8dd1-8e5c8e78f47a.png)
+
+
 
 To move a file to another folder, click on the file line and choose Move option in the actions menu displayed on the top right of the files table.
 
