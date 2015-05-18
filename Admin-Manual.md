@@ -67,8 +67,10 @@ You can also block this user, change his/her password or delete user using top r
 
 ![peps-admin-users-add-team-view](https://cloud.githubusercontent.com/assets/817369/7517818/770d7eb8-f4d7-11e4-91f3-38e405b2ee5c.png)
 
-## Advanced features
+## Adding applications
 
-You can create an app like chat and display it inside PEPS.
+PEPS acts as a platform, to which you can add applications.
+For instance, [PEPS Chat](https://github.com/MLstate/PEPS-chat) is a multi-channel chat application that can be added to PEPS.
+To create an app, define the address of the server running PEPS Chat. Keys will be created, that you should then specify in PEPS Chat parameters.
 
 ![peps-admin-apps-view](https://cloud.githubusercontent.com/assets/817369/7520729/0dd20b6e-f4e9-11e4-9229-9d674b2a9d38.png)
