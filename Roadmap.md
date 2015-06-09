@@ -3,6 +3,7 @@
 - Conversations view **DONE**
 - Client-side encryption for messages **DONE**
 - Client-side encryption for file sharing **DONE**
+- Internationalization support **DONE**. Now help us translate PEPS!
 - Chat: A chat application that connects to PEPS will be released as an open source plugin for PEPS in Q2 2015. **DONE**
 
 # Work in Progress for 1.0
