@@ -1,7 +1,9 @@
 # Done before 1.0
 
 - Conversations view **DONE**
-- Client-side encryption **DONE**
+- Client-side encryption for messages **DONE**
+- Client-side encryption for file sharing **DONE**
+- Chat: A chat application that connects to PEPS will be released as an open source plugin for PEPS in Q2 2015. **DONE**
 
 # Work in Progress for 1.0
 
@@ -11,17 +13,16 @@ Our core priority is to iron out all remaining bugs in PEPS before adding new fe
 
 ## File sharing
 
-- Compatibility with the Dropbox API
-- Client-side encryption
-
-## Applications
-
-- Chat: A chat application that connects to PEPS will be released as an open source plugin for PEPS in Q2 2015.
+- Full compatibility with the Dropbox API and use of a native synchronization client
 
 # 1.0 Release
 
-Target date: May 2015
+Target date: September 2015
 
 # Planned after 1.0
 
+## Applications
+
 - Calendar: We plan to integrate a client-side interface to an existing Calendar server such as [Radicale](http://radicale.org/)
+- Compatibility with SMS: Integration of [RapidSMS](https://www.rapidsms.org/)
+- Ability to view and edit Office documents: Integration of [WebODF](http://webodf.org/about/features.html)
