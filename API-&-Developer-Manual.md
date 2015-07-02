@@ -1,6 +1,10 @@
-**WIP, this section will be improved soon**
+% PEPS API Guide
 
-A [sample python script](https://github.com/MLstate/PEPS/blob/master/scripts/python/webmail.py) demonstrates the use of the PEPS API which will be fully documented here.
+**This document is a preliminary version of the PEPS public API.**
+
+PEPS offers numerous APIs, and is gaining APIs quickly.
+This document details the endpoints and their detailed use.
+    A [sample python script](https://github.com/MLstate/PEPS/blob/master/scripts/python/webmail.py) demonstrates the practical use of the PEPS API.
 
 # Login
 
@@ -15,7 +19,7 @@ The command `webmail = WebmailApi()` will initiate the connection using these pa
 
 ## Direct login
 To switch to direct login, the `consumer_key` must be assigned to the empty string in `config.py`.
-The credentials are prompted during the construction of the `WebmailApi` object. 
+The credentials are prompted during the construction of the `WebmailApi` object.
 
 # API
 
@@ -95,7 +99,7 @@ If successful, the response will be a json value of type:
 ```
 if the tag corresponds to a label, and
 ```javascript
-{ 
+{
   'folder':
   {
     'id': string,
@@ -146,11 +150,11 @@ The `data` parameters must be of the form:
     'description': string,
     'category': category
   }
-} 
+}
 ```
 for labels, and
 ```javascript
-{ 'folder': {'name': string} } 
+{ 'folder': {'name': string} }
 ```
 for folders.
 
@@ -197,3 +201,89 @@ Fetch a resource metadata.
 * `file_limit` not used
 
 The metadata is returned in the response body.
+
+# List of endpoints
+
+### OAuth protocol
+
+    GET    "/oauth/request_token" .*
+    GET    "/oauth/authorize" .*
+    POST   "/oauth/access_token" .*
+    GET    "/oauth/gnameadmin" .*
+    GET    "/oauth/logout" .*
+
+### Direct login
+
+    POST   "/login" .*
+
+### Drafts
+
+    Create: POST   "/users/" uid=user_id "/drafts"(.)
+    Delete: DELETE "/users/" uid=user_id "/drafts/" mid=message_id
+    Get: GET    "/users/" uid=user_id "/drafts/" mid=message_id
+    List: GET    "/users/" uid=user_id "/drafts": Http.Json.not_found({error
+    Update: PUT    "/users/" uid=user_id "/drafts/" mid=message_id
+    Send: POST   "/users/" uid=user_id "/drafts/send"
+    List: GET    "/users/" uid=user_id "/history" ("?" .*)?
+
+### Folders
+
+    Create: POST   "/users/" uid=user_id "/folders" ("?" .*)?
+    Delete: DELETE "/users/" uid=user_id "/folders/" fid=folder_id ("?" .*)?
+    List: GET    "/users/" uid=user_id "/folders" ("?" .*)?
+    Update: PUT    "/users/" uid=user_id "/folders/" fid=folder_id ("?" .*)?
+    Get: GET    "/users/" uid=user_id "/folders/" fid=folder_id ("?" .*)?
+    Patch: PATCH  "/users/" uid=user_id "/folders/" fid=folder_id ("?" .*)?
+
+### Tags: a mix of folder and label operations
+
+    Get: GET    "/users/" uid=user_id "/tags/" id=string_id ("?" .*)?
+    List: GET    "/users/" uid=user_id "/tags" ("?" .*)?
+    Delete: DELETE "/users/" uid=user_id "/tags/" id=string_id ("?" .*)?
+    Create: POST   "/users/" uid=user_id "/tags" ("?" .*)?
+    Update: PUT    "/users/" uid=user_id "/tags/" id=string_id ("?" .*)?
+
+### Messages
+
+    Delete: DELETE "/users/" uid=user_id "/messages/" mid=message_id ("?" .*)?
+    Get: GET    "/users/" uid=user_id "/messages/" mid=message_id ("?" .*)?
+    List: GET    "/users/" uid=user_id "/messages" ("?" .*)?
+    Modify: POST   "/users/" uid=user_id "/messages/" mid=message_id "/modify" ("?" .*)?
+    Send: POST   "/users/" uid=user_id "/messages/send" ("?" .*)?
+    Trash: POST   "/users/" uid=user_id "/messages/" mid=message_id "/trash" ("?" .*)?
+    Untrash: POST   "/users/" uid=user_id "/messages/" mid=message_id "/untrash" ("?" .*)?
+
+### Attachments
+
+    GET    "/users/" uid=user_id "/messages/" mid=message_id "/attachments/" fid=file_id ("?" .*)?
+
+### Users
+
+    History: GET    "/users/history" ("?" .*)?
+    Get: GET    "/users/" uid=user_id ("?" .*)?
+    Create new users: POST   "/users" ("?" .*)?
+    Update existing users (except for teams): PUT    "/users/" uid=user_id ("?" .*)?
+    List: GET    "/users" ("?" .*)?
+    Delete: DELETE "/users/" uid=user_id ("?" .*)?
+    Update user teams: PUT    "/users/" uid=user_id "/move" ("?" .*)?
+
+### Teams
+
+    History: GET    "/teams/history" ("?" .*)?
+    Get: GET    "/teams/" tid=team_id ("?" .*)?
+    Create: POST   "/teams" ("?" .*)?
+    Update: PUT    "/teams/" tid=team_id  ("?" .*)?
+    Delete: DELETE "/teams/" tid=team_id ("?" .*)?
+    List: GET    "/teams" ("?" .*)?
+
+### Files
+
+    Metadata: GET    "/files/metadata/" path=((!"?" .)*) ("?" .*)?
+    Folder creation: POST   "/fileops/create_folder" ("?" .*)?
+    File and directory copy: POST   "/fileops/copy" ("?" .*)?
+    Deletion: POST   "/fileops/delete" ("?" .*)?
+    Move: POST   "/fileops/move" ("?" .*)?
+
+### Notifications
+
+    GET    "/notify/" user=user_id ("?" .*)?
