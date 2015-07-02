@@ -1,4 +1,5 @@
 % PEPS API Guide
+% MLstate
 
 **This document is a preliminary version of the PEPS public API.**
 
@@ -201,6 +202,10 @@ Fetch a resource metadata.
 * `file_limit` not used
 
 The metadata is returned in the response body.
+
+# Encryption
+
+PEPS uses end-to-end encryption. Therefore, API clients should implement encryption on their own. Since implementing cryptography is hard, we recommend that you contact [MLstate](mailto:contact@mlstate.com) to get in touch with us to learn more about encryption APIs and how to use them.
 
 # List of endpoints
 
