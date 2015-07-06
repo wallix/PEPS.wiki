@@ -39,3 +39,4 @@ Target date: September 2015
 - Contacts sorter, merger and improver
 - Native mobile apps
 - WebRTC support
+- Support multiple domains
