@@ -10,12 +10,13 @@ PEPS is an already mature, full-stack solution comprising both the server softwa
 
 # Why PEPS?
 
+PEPS is an **open source** product with the following features: 
+
 1. Go beyond standard email protocols, while keeping compatibility
 2. Cloud storage built-in and tightly integrated with messaging
-2. Modern RESTful API for everything
+2. Modern RESTful API
 3. Available as software
 4. Modern UX and design
-5. Available for free up to 30 accounts
 
 # PEPS in 3 minutes
 
