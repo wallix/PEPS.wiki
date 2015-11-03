@@ -1,3 +1,5 @@
+Encryption is part of the security features of Peps.
+
 ### PEPS supports encrypted transport
 
 All connections between client and server are encrypted using TLS.
