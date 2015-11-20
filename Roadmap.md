@@ -12,24 +12,20 @@
 
 Our core priority is to iron out all remaining bugs in PEPS before adding new features. 
 
-## File sharing
-
-- Full compatibility with the Dropbox API and use of a native synchronization client
-
 ## UX
 
 - Generalize Drag and Drop
 
 # 1.0 Release
 
-Target date: September 2015
+Target date: February 2016
 
 # Planned after 1.0
 
 - Calendar: We plan to integrate a client-side interface to an existing Calendar server such as [Radicale](http://radicale.org/) with encryption support
 - Compatibility with SMS: Integration of [RapidSMS](https://www.rapidsms.org/)
 - Ability to view and edit Office documents: Integration of [WebODF](http://webodf.org/about/features.html)
-- IMAP and ActiveSync server
+- [[IMAP]] and ActiveSync server
 - Translations: PEPS strings are internationalized. Help us translate!
 - Integration with audio calls
 - More items in Dashboard (Facebook, Twitter, etc.)
@@ -40,3 +36,5 @@ Target date: September 2015
 - Native mobile apps
 - WebRTC support
 - Support multiple domains
+- Full compatibility with the Dropbox API
+- Native synchronization client
