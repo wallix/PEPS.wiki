@@ -12,3 +12,4 @@ Encryption is transparent, and applied to all messages and files classified with
 
 Encryption relies on [PBKDF2](http://en.wikipedia.org/wiki/PBKDF2) to derive keys from the user password. Note that if a user looses its password, encrypted content will not be recovered.
 
+More information is available in French in the [[Chiffrement]] page.
