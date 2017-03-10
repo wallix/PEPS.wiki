@@ -18,7 +18,7 @@ Our core priority is to iron out all remaining bugs in PEPS before adding new fe
 
 # 1.0 Release
 
-Target date: February 2016
+We are now working on a new implementation for Peps, which will be released in June 2017.
 
 # Planned after 1.0
 
